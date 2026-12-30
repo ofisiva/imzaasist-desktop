@@ -2,8 +2,6 @@
 İmza Kurulum &amp; Aktivasyon Asistanı
 https://imzaasist.com.tr/
 
-### Kısa Tanıtım (Web Sitesi & Özet Alanlar İçin)
-
 **İmzaAsist — E-İmza ve Mali Mühür Kurulum, Aktivasyon & Bayi Yönetim Asistanı**
 
 E-İmza ve Mali Mühür kurulumlarında yaşanan sürücü, Java ve tarayıcı uyumluluk sorunlarını tek tıkla ortadan kaldırın. **Windows, macOS ve Linux (Pardus / Ubuntu)** üzerinde çalışan İmzaAsist; USB akıllı kart okuyucunuzu otomatik algılar, eksik sürücü ve yazılımları kurar, sektörel güvenlik ayarlarını yapar ve PIN + test imzasıyla cihazınızın kullanıma hazır olduğunu saniyeler içinde doğrular.
